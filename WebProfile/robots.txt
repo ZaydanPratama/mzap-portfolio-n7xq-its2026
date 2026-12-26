@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mzap-portfolio-n7xq-its2026.vercel.app/sitemap.xml
