@@ -1,9 +1,3 @@
-
-/* ==================================================
-   1. WARNA DAN PENGATURAN DASAR
-   ================================================== */
-
-/* Variabel warna agar mudah digunakan ulang */
 :root {
     --olive: #4F5330;
     --cream: #EEE7D7;
@@ -13,22 +7,18 @@
     --border: #D5CEBC;
 }
 
-/* Mengatur ukuran elemen agar lebih mudah dihitung */
 * {
     box-sizing: border-box;
 }
 
-/* Mengatur perilaku scroll halaman */
 html {
     scroll-behavior: smooth;
 }
 
-/* Memberi ruang agar section tidak tertutup navbar sticky */
 .scroll-section {
     scroll-margin-top: 82px;
 }
 
-/* Tampilan dasar seluruh halaman */
 body {
     margin: 0;
     background: var(--warm-white);
@@ -37,15 +27,10 @@ body {
     line-height: 1.6;
 }
 
-/* Menghilangkan garis bawah pada link */
 a {
     color: inherit;
     text-decoration: none;
 }
-
-/* ==================================================
-   2. NAVBAR
-   ================================================== */
 
 .navbar {
     position: sticky;
@@ -61,7 +46,6 @@ a {
     border-bottom: 1px solid var(--border);
 }
 
-/* Efek lazy reveal untuk section yang masuk viewport */
 .js .lazy-section {
     opacity: 0;
     transform: translateY(45px);
@@ -73,7 +57,6 @@ a {
     transform: translateY(0);
 }
 
-/* Logo MZAP */
 .logo {
     color: var(--olive);
     font-family: "Space Grotesk", sans-serif;
@@ -83,14 +66,12 @@ a {
     letter-spacing: -1.5px;
 }
 
-/* Menu navigasi */
 .navbar nav {
     display: flex;
     flex-wrap: wrap;
     gap: 28px;
 }
 
-/* Link navigasi */
 .navbar nav a {
     color: var(--olive);
     font-size: 12px;
@@ -98,18 +79,12 @@ a {
     letter-spacing: 1px;
 }
 
-/* Menandai halaman yang sedang dibuka */
 .navbar nav a:hover,
 .navbar nav a.active {
     border-bottom: 2px solid var(--olive);
     padding-bottom: 6px;
 }
 
-/* ==================================================
-   3. KOMPONEN UMUM
-   ================================================== */
-
-/* Teks kategori kecil di atas judul */
 .eyebrow {
     margin-bottom: 14px;
     color: #777A58;
@@ -118,12 +93,10 @@ a {
     letter-spacing: 2px;
 }
 
-/* Warna eyebrow untuk background gelap */
 .eyebrow.light {
     color: #D5D2B6;
 }
 
-/* Tombol umum */
 .btn {
     display: inline-block;
     padding: 13px 22px;
@@ -135,30 +108,25 @@ a {
     transition: 0.2s;
 }
 
-/* Tombol utama */
 .btn-primary {
     background: var(--olive);
     color: var(--cream);
 }
 
-/* Tombol alternatif */
 .btn-outline {
     color: var(--olive);
 }
 
-/* Tombol pada background gelap */
 .btn-light {
     background: var(--cream);
     color: var(--olive);
     border-color: var(--cream);
 }
 
-/* Efek saat tombol diarahkan kursor */
 .btn:hover {
     opacity: 0.8;
 }
 
-/* Link menuju halaman lain */
 .text-link {
     display: inline-block;
     margin-top: 12px;
@@ -167,15 +135,10 @@ a {
     font-weight: 700;
 }
 
-/* ==================================================
-   4. HOME / HERO SECTION
-   ================================================== */
-
 .hero {
     padding: 45px 7.5% 75px;
 }
 
-/* Kotak utama hero */
 .hero-content {
     max-width: 1250px;
     margin: auto;
@@ -189,12 +152,10 @@ a {
     border-radius: 25px;
 }
 
-/* Area teks hero */
 .hero-text {
     max-width: 650px;
 }
 
-/* Judul perkenalan */
 .hero-text h1 {
     margin: 0 0 15px;
     font-size: clamp(44px, 6vw, 64px);
@@ -202,18 +163,15 @@ a {
     letter-spacing: -2px;
 }
 
-/* Warna nama */
 .hero-text h1 span {
     color: var(--olive);
 }
 
-/* Subjudul */
 .hero-text h2 {
     color: var(--olive);
     font-size: 18px;
 }
 
-/* Deskripsi hero */
 .hero-text > p:not(.eyebrow) {
     max-width: 580px;
     color: var(--muted);
@@ -221,7 +179,6 @@ a {
     line-height: 1.8;
 }
 
-/* Kelompok tombol */
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
@@ -229,7 +186,6 @@ a {
     margin-top: 25px;
 }
 
-/* Lingkaran foto profil */
 .hero-image {
     width: 310px;
     height: 310px;
@@ -240,28 +196,21 @@ a {
     background: #E3DDCA;
 }
 
-/* Foto di dalam lingkaran */
 .hero-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-/* ==================================================
-   5. HOME PREVIEW
-   ================================================== */
-
 .preview-section {
     padding: 75px 7.5%;
     background: var(--warm-white);
 }
 
-/* Section dengan background cream */
 .section-cream {
     background: #F3EEE3;
 }
 
-/* Judul preview */
 .preview-section h2 {
     max-width: 750px;
     margin-bottom: 14px;
@@ -269,23 +218,17 @@ a {
     line-height: 1.2;
 }
 
-/* Deskripsi preview */
 .preview-section > p:not(.eyebrow) {
     max-width: 650px;
     color: var(--muted);
     line-height: 1.8;
 }
 
-/* ==================================================
-   6. JUDUL HALAMAN
-   ================================================== */
-
 .page-heading {
     padding: 75px 7.5% 35px;
     text-align: center;
 }
 
-/* Judul utama halaman */
 .page-heading h1 {
     max-width: 750px;
     margin: 0 auto 15px;
@@ -294,7 +237,6 @@ a {
     letter-spacing: -1.5px;
 }
 
-/* Deskripsi halaman */
 .page-heading > p:last-child {
     max-width: 650px;
     margin-left: auto;
@@ -302,10 +244,6 @@ a {
     color: var(--muted);
     line-height: 1.8;
 }
-
-/* ==================================================
-   7. ABOUT PAGE
-   ================================================== */
 
 .about-container {
     padding: 35px 7.5% 80px;
@@ -315,7 +253,6 @@ a {
     gap: 65px;
 }
 
-/* Kotak foto About */
 .about-image {
     height: 430px;
     overflow: hidden;
@@ -324,7 +261,6 @@ a {
     background: var(--cream);
 }
 
-/* Foto About */
 .about-image img {
     width: 100%;
     height: 100%;
@@ -332,27 +268,23 @@ a {
     object-fit: cover;
 }
 
-/* Judul deskripsi About */
 .about-description h2 {
     margin-bottom: 18px;
     font-size: clamp(28px, 4vw, 42px);
     line-height: 1.2;
 }
 
-/* Paragraf About */
 .about-description > p:not(.eyebrow) {
     color: var(--muted);
     font-size: 14px;
     line-height: 1.8;
 }
 
-/* Daftar informasi pribadi */
 .personal-details {
     margin-top: 25px;
     border-top: 1px solid var(--border);
 }
 
-/* Baris informasi */
 .personal-details div {
     padding: 13px 0;
     display: flex;
@@ -361,35 +293,25 @@ a {
     border-bottom: 1px solid var(--border);
 }
 
-/* Label informasi */
 .personal-details span {
     color: #777A58;
     font-size: 11px;
     letter-spacing: 1px;
 }
 
-/* Isi informasi */
 .personal-details strong {
     text-align: right;
     font-size: 13px;
 }
 
-/* ==================================================
-   8. EXPERIENCE PAGE
-   ================================================== */
-
 .experience-grid {
     padding: 25px 7.5% 80px;
     display: grid;
-
-    /* Membuat tiga kolom kartu */
     grid-template-columns: repeat(3, 1fr);
-
     gap: 18px;
     background: var(--cream);
 }
 
-/* Kartu pengalaman */
 .experience-card {
     padding: 25px;
     border: 1px solid var(--border);
@@ -397,7 +319,6 @@ a {
     background: #F5F1E8;
 }
 
-/* Kategori pengalaman */
 .card-category {
     margin-bottom: 10px;
     color: #858766;
@@ -406,21 +327,18 @@ a {
     letter-spacing: 1.3px;
 }
 
-/* Nama posisi */
 .experience-card h2 {
     margin-bottom: 8px;
     font-size: 19px;
     line-height: 1.4;
 }
 
-/* Nama organisasi */
 .experience-card h3 {
     margin-bottom: 12px;
     color: var(--olive);
     font-size: 13px;
 }
 
-/* Deskripsi pengalaman */
 .experience-card > p:last-child {
     margin-bottom: 0;
     color: var(--muted);
@@ -428,22 +346,14 @@ a {
     line-height: 1.7;
 }
 
-/* ==================================================
-   9. PROJECTS PAGE
-   ================================================== */
-
 .project-grid {
     padding: 25px 7.5% 80px;
     display: grid;
-
-    /* Membuat tiga kolom proyek */
     grid-template-columns: repeat(3, 1fr);
-
     gap: 22px;
     background: #F3EEE3;
 }
 
-/* Kartu proyek */
 .project-card {
     padding: 23px;
     border: 1px solid var(--border);
@@ -451,7 +361,6 @@ a {
     background: #F8F5EC;
 }
 
-/* Area visual proyek */
 .project-image {
     width: 100%;
     height: 165px;
@@ -462,20 +371,17 @@ a {
     object-fit: cover;
 }
 
-/* Judul proyek */
 .project-card h2 {
     margin-bottom: 10px;
     font-size: 19px;
 }
 
-/* Deskripsi proyek */
 .project-card > p:not(.card-category) {
     color: var(--muted);
     font-size: 13px;
     line-height: 1.7;
 }
 
-/* Kumpulan label teknologi */
 .tech-tags {
     display: flex;
     flex-wrap: wrap;
@@ -483,7 +389,6 @@ a {
     margin-top: 17px;
 }
 
-/* Label teknologi */
 .tech-tags span {
     padding: 6px 9px;
     background: #E3DDCA;
@@ -491,10 +396,6 @@ a {
     font-size: 10px;
     font-weight: 700;
 }
-
-/* ==================================================
-   10. CONTACT PAGE
-   ================================================== */
 
 .contact-banner,
 .contact-page {
@@ -507,7 +408,6 @@ a {
     color: var(--cream);
 }
 
-/* Judul Contact */
 .contact-banner h2,
 .contact-page h1 {
     margin-bottom: 15px;
@@ -515,13 +415,11 @@ a {
     line-height: 1.2;
 }
 
-/* Halaman Contact utama */
 .contact-page {
     min-height: 65vh;
     justify-content: center;
 }
 
-/* Deskripsi Contact */
 .contact-page > p:not(.eyebrow) {
     max-width: 550px;
     margin-bottom: 28px;
@@ -529,7 +427,6 @@ a {
     line-height: 1.8;
 }
 
-/* Link media sosial */
 .social-links {
     margin-top: 35px;
     display: flex;
@@ -538,7 +435,6 @@ a {
     gap: 25px;
 }
 
-/* Tampilan link sosial */
 .social-links a {
     width: 58px;
     height: 58px;
@@ -559,17 +455,11 @@ a {
     width: 34px;
     height: 34px;
     object-fit: contain;
-
-    /* Mengubah logo gelap menjadi cream tanpa menambah file aset */
     filter: grayscale(1) contrast(1000%) invert(1)
             sepia(1) saturate(300%) hue-rotate(345deg)
             brightness(0.96);
     mix-blend-mode: screen;
 }
-
-/* ==================================================
-   11. FOOTER
-   ================================================== */
 
 .footer {
     padding: 22px 7.5%;
@@ -586,13 +476,7 @@ a {
     margin: 0;
 }
 
-/* ==================================================
-   12. RESPONSIVE TABLET
-   ================================================== */
-
 @media (max-width: 900px) {
-
-    /* Mengurangi jarak navbar */
     .navbar {
         padding: 18px 5%;
     }
@@ -601,32 +485,23 @@ a {
         gap: 15px;
     }
 
-    /* Menyesuaikan foto hero */
     .hero-image {
         width: 240px;
         height: 240px;
     }
 
-    /* Grid menjadi dua kolom */
     .experience-grid,
     .project-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Mengurangi jarak About */
     .about-container {
         gap: 35px;
         grid-template-columns: 1fr 1.3fr;
     }
 }
 
-/* ==================================================
-   13. RESPONSIVE MOBILE
-   ================================================== */
-
 @media (max-width: 640px) {
-
-    /* Navbar berubah menjadi vertikal */
     .navbar {
         align-items: flex-start;
         flex-direction: column;
@@ -640,12 +515,10 @@ a {
         font-size: 10px;
     }
 
-    /* Menyesuaikan ruang scroll dengan navbar yang menjadi dua baris */
     .scroll-section {
         scroll-margin-top: 130px;
     }
 
-    /* Hero berubah menjadi satu kolom */
     .hero-content {
         flex-direction: column-reverse;
         align-items: flex-start;
@@ -662,7 +535,6 @@ a {
         font-size: 44px;
     }
 
-    /* About menjadi satu kolom */
     .about-container {
         grid-template-columns: 1fr;
     }
@@ -671,13 +543,11 @@ a {
         height: 350px;
     }
 
-    /* Kartu menjadi satu kolom */
     .experience-grid,
     .project-grid {
         grid-template-columns: 1fr;
     }
 
-    /* Informasi About ditumpuk */
     .personal-details div {
         flex-direction: column;
         gap: 5px;
@@ -687,7 +557,6 @@ a {
         text-align: left;
     }
 
-    /* Footer menjadi vertikal */
     .footer {
         flex-direction: column;
     }
